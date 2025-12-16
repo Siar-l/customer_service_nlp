@@ -1,0 +1,22 @@
+[
+    {
+        "input": "Wo ist meine Bestellung?",
+        "response": "Gerne helfe ich ihnen wieter. Haben Sie Ihre Bestellungsnummer zur Hand?"
+
+    },
+    {
+        "input": "Mein Paket ist beschädigt angekommen.",
+        "response": "Es tut mir leid zu hören, dass Ihr Paket beschädigt angekommen ist. Bitte senden Sie uns Fotos des Schadens und Ihre Bestellnummer, damit wir Ihnen weiterhelfen können."
+
+    },
+    {
+        "input": "Ich brauche Hilfe bei der Kontoeinrichtung.",
+        "response": "Natürlich! Ich kann Ihnen bei der Einrichtung Ihres Kontos helfen. Welche Schritte bereiten Ihnen Schwierigkeiten?"
+
+    },
+    {
+        "input": "Die App stürzt ab, wenn ich mich anmelde.",
+        "response": "Das klingt ärgerlich. Haben Sie die neueste Version der App installiert? Versuchen Sie auch, die App neu zu starten oder neu zu installieren."
+
+    }
+]

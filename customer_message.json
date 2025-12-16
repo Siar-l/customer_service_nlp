@@ -1,0 +1,22 @@
+[
+    {
+        "text": "Hallo, ich habe gestern eine Bestellung aufgegeben und wollte fragen, wann sie geliefert wird?",
+        "category": "Bestellung",
+        "intent": "Statusanfrage"
+    },
+    {
+        "text": "Ich bin sehr unzufrieden mit der Lieferung. Das Paket kam beschädigt an.",
+        "category": "Beschwerde",
+        "intent": "Reklamation"
+    },
+    {
+        "text": "Können Sie mir bei der Einrichtung meines Kontos helfen?",
+        "category": "Service",
+        "intent": "Hilfe"
+    },
+    {
+        "text": "Die App stürzt immer ab wenn ich mich anmelden möchte.",
+        "category": "Technisch",
+        "intent": "Fehlermeldung"
+    }
+]
